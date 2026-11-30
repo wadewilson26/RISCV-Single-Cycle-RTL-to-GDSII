@@ -1,0 +1,35 @@
+# Cadence NCLaunch / SimVision / Xcelium
+worklib/
+INCA_libs/
+xcelium.d/
+*.shm/
+*.trn
+*.dsn
+*.log
+*.history
+*.key
+ncvlog.*
+ncelab.*
+ncsim.*
+simvision.*
+
+# Cadence Genus & Innovus
+genus.cmd*
+genus.log*
+innovus.cmd*
+innovus.log*
+innovus.logv*
+fv/
+timingReports/
+*.enc
+*.enc.dat/
+*.gds
+*.def
+*.spef
+.cadence/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
